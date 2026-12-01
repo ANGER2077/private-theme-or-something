@@ -1,0 +1,231 @@
+{
+  "name": "Discord+ (Chara / Undertale)",
+  "description": "Converted from PlusInsta's Discord+ CSS theme (Chara backdrop, crimson-orange accents, dark & light palettes).",
+  "authors": [
+    {
+      "name": "PlusInsta",
+      "id": "309931975102300160"
+    }
+  ],
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#F7F3F3",
+      "#171F26"
+    ],
+    "HEADER_SECONDARY": [
+      "#BAA1A1",
+      "#52616F"
+    ],
+    "TEXT_NORMAL": [
+      "#E5DCDC",
+      "#29333D"
+    ],
+    "TEXT_MUTED": [
+      "#8D6868",
+      "#768593"
+    ],
+    "TEXT_LINK": [
+      "#F09942",
+      "#1880AA"
+    ],
+    "TEXT_DANGER": [
+      "#EC6A51",
+      "#C92A2A"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#BAA1A1",
+      "#52616F"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F7F3F3",
+      "#171F26"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#EC6A51",
+      "#7E205F"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#8D6868",
+      "#768593"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#130606",
+      "#F8F2F6"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#1E0B0B",
+      "#F0E5ED"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#170707",
+      "#EADCE5"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0C0303",
+      "#E7D0DF"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#371515",
+      "#DDC6D5"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#250E0E",
+      "#FBF8FA"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#130606",
+      "#F8F2F6"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#1E0B0B",
+      "#F0E5ED"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#0C0303",
+      "#E7D0DF"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#521F1459",
+      "#E0B8D359"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#521F1459",
+      "#E0B8D359"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#82291773",
+      "#DCA3C973"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#9C2D1680",
+      "#DF9FCA80"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#401C1C",
+      "#DDC6D5"
+    ],
+    "CHAT_BACKGROUND": [
+      "#130606CC",
+      "#F8F2F6CC"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#1E0B0B",
+      "#F0E5ED"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#BAA1A1",
+      "#52616F"
+    ],
+    "CHANNEL_ICON": [
+      "#EC6A51",
+      "#7E205F"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#1E0B0B",
+      "#F0E5ED"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#0C0303",
+      "#E7D0DF"
+    ],
+    "EMBED_BACKGROUND": [
+      "#170707",
+      "#EADCE5"
+    ],
+    "KEYBOARD": [
+      "#0C0303",
+      "#E7D0DF"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#371515",
+      "#DDC6D5"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#1E0B0B",
+      "#F0E5ED"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#B83014",
+      "#7E205F"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent",
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#E63B19",
+      "#7E205F"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#0C0303",
+      "#E7D0DF"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#130606",
+      "#F8F2F6"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#1E0B0B",
+      "#F0E5ED"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#0C0303",
+      "#E7D0DF"
+    ],
+    "BG_MOD_FAINT": [
+      "#2C111180",
+      "#E8D9E380"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#341414A6",
+      "#E2CFDCA6"
+    ],
+    "BG_MOD_STRONG": [
+      "#572419B2",
+      "#DEBAD2B2"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#F7F3F3",
+    "PRIMARY_200": "#E5DCDC",
+    "PRIMARY_300": "#BAA1A1",
+    "PRIMARY_360": "#BAA1A1",
+    "PRIMARY_400": "#8D6868",
+    "PRIMARY_500": "#4C2424",
+    "PRIMARY_600": "#130606",
+    "PRIMARY_630": "#1E0B0B",
+    "PRIMARY_660": "#170707",
+    "PRIMARY_700": "#0C0303",
+    "PRIMARY_800": "#080202",
+    "BRAND_260": "#F48F7B",
+    "BRAND_360": "#EC6A51",
+    "BRAND_500": "#E63B19",
+    "BRAND_560": "#B83014",
+    "BRAND_600": "#8A240F",
+    "PLUM_1": "#F7F3F3",
+    "PLUM_3": "#E5DCDC",
+    "PLUM_4": "#E5DCDC",
+    "PLUM_6": "#BAA1A1",
+    "PLUM_9": "#8D6868",
+    "PLUM_10": "#6E3535",
+    "PLUM_11": "#4F2222",
+    "PLUM_13": "#371515",
+    "PLUM_15": "#250E0E",
+    "PLUM_16": "#1E0B0B",
+    "PLUM_17": "#170707",
+    "PLUM_18": "#130606",
+    "PLUM_20": "#0C0303",
+    "PLUM_22": "#0C0303",
+    "PLUM_24": "#080202",
+    "WHITE_500": "#F7F3F3",
+    "YELLOW_300": "#F09942",
+    "RED_400": "#E63B19"
+  },
+  "background": {
+    "blur": 0,
+    "url": "https://undertale.wiki/images/Intro_screenshot_Chara.png?cb=lqeetn&h=thumb.php&f=Intro_screenshot_Chara.png",
+    "alpha": 0.85,
+    "color": "#130606"
+  },
+  "spec": 2
+}
